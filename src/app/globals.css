@@ -24,3 +24,24 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* Плавные переходы */
+.transition-colors {
+  transition:
+    color 0.2s ease,
+    background-color 0.2s ease;
+}
+
+/* Адаптивность: убирать отступ основного контента на мобильных */
+@media (max-width: 768px) {
+  .main-content {
+    margin-left: 0;
+  }
+}
+
+/* Тёмная тема */
+@media (prefers-color-scheme: dark) {
+  body {
+    background-color: #000;
+  }
+}
