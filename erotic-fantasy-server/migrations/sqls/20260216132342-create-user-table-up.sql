@@ -1,0 +1,10 @@
+CREATE TABLE "User" (
+  "id" SERIAL PRIMARY KEY,
+  "email" VARCHAR(255) UNIQUE NOT NULL,
+  "password" VARCHAR(255) NOT NULL,
+  "name" VARCHAR(100),
+  "role" VARCHAR(50) DEFAULT 'USER',
+  "isActive" BOOLEAN DEFAULT TRUE,
+  "createdAt" TIMESTAMP DEFAULT NOW(),
+  "updatedAt" TIMESTAMP DEFAULT NOW()
+);

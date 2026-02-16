@@ -1,0 +1,40 @@
+# Игнорировать файлы окружения
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Игнорировать папки с зависимостями
+node_modules/
+vendor/
+
+# Игнорировать скомпилированные файлы
+*.o
+*.pyc
+*.class
+
+# Игнорировать выходные папки сборок
+/build
+/dist
+/out
+/target
+
+# Игнорировать логи и временные файлы
+*.log
+*.tmp
+*.lock
+
+# Игнорировать системные файлы
+.DS_Store
+Thumbs.db
+
+
+# Игнорировать настройки IDE
+.idea/
+.vscode/
+*.swp
+
+# Игнорировать кэш
+.cache/
+.nyc_output/
